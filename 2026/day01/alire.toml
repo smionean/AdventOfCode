@@ -1,0 +1,12 @@
+name = "day01"
+description = "advent of code 2026 day 1"
+version = "0.1.0-dev"
+
+authors = ["Simon Bean"]
+maintainers = ["Simon Bean <smionean@gmail.com>"]
+maintainers-logins = ["smionean"]
+licenses = "MIT"
+website = ""
+tags = []
+
+executables = ["day01"]
