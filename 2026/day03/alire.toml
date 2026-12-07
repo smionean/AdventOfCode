@@ -1,0 +1,15 @@
+name = "day03"
+description = "aoc_2026_03"
+version = "0.1.0-dev"
+
+authors = ["Simon Bean"]
+maintainers = ["Simon Bean <smionean@gmail.com>"]
+maintainers-logins = ["smionean"]
+licenses = "MIT"
+website = ""
+tags = []
+
+executables = ["day03"]
+
+[build-switches]
+"*".Ada_Version = "Ada2022"
